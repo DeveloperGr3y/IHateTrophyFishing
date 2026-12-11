@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.0](https://github.com/DeveloperGr3y/IHateTrophyFishing/compare/v0.5.0...v0.6.0) (2026-12-11)
+
+
+### Features
+
+* **roulette:** Diamond Spotlight clears the screen for Diamond spins ([#35](https://github.com/DeveloperGr3y/IHateTrophyFishing/issues/35)) ([a105f0a](https://github.com/DeveloperGr3y/IHateTrophyFishing/commit/a105f0a8dc1d3a97b70628c2be29f03e5c097dd0))
+* support Minecraft 26.3 ([#36](https://github.com/DeveloperGr3y/IHateTrophyFishing/issues/36)) ([48b1dd4](https://github.com/DeveloperGr3y/IHateTrophyFishing/commit/48b1dd4ea51a52ca94e2e35b18a1876f5ac9301f))
+
 ## [0.5.0](https://github.com/DeveloperGr3y/IHateTrophyFishing/compare/v0.4.0...v0.5.0) (2026-10-11)
 
 
